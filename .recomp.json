@@ -1,0 +1,21 @@
+{
+  "game": "Second Hanafuda Impact",
+  "original": [
+    {
+      "region": "Japan",
+      "revision": "Windows CD-ROM (EVA_HANA.EXE)"
+    }
+  ],
+  "system": "Windows",
+  "type": "recomp",
+  "status": "released",
+  "targets": ["Wii"],
+  "toolchain": "WiiRevs",
+  "project": "Second Hanafuda Impact for Wii",
+  "approach": "The Windows x86 executable statically translated to C; its Win32 calls recreated on the Wii, the MIDI music through a soundfont",
+  "notes": "Runs natively on a real Wii, launched with the Homebrew Channel. Wii Remote pointer or sideways, Classic Controller and GameCube controller; English subtitles for the voices; rumble; 480p.",
+  "tags": ["gainax", "cards", "wii"],
+  "maintainers": [{ "name": "WiiRevs", "link": "https://wiirevs.com" }],
+  "links": [{ "label": "WiiRevs", "url": "https://wiirevs.com" }],
+  "launchers": [{ "path": "evahana.zip", "in": "release", "format": "zip" }]
+}
