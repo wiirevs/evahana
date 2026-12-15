@@ -31,6 +31,10 @@ Point the Wii Remote and press A to click; + or 1 accepts, B or 2 goes back. Hel
 
 The game's MIDI music plays through [TimGM6mb](https://sourceforge.net/p/mscore/code/HEAD/tree/trunk/mscore/share/sound/) by Tim Brechbill (GPL-2), included as `wiirevs/evahana/TimGM6mb.sf2`. Without it the game plays its voices and sound effects but no music.
 
+## Don't redistribute or repackage
+
+Only download WiiRevs releases from this repo's [Releases](../../releases/latest) page or via the [WiiRevs Pit Lane](https://github.com/wiirevs/pitlane) app. The files can't be redistributed or repackaged, so don't share copies, put them in other packs, collections or channel/forwarder injects, or modify the release. We can only help with official releases installed as described above, and a copy from elsewhere may be an old release whose bugs are fixed in the latest release.
+
 ## Feedback
 
 Found a problem or have a question? Use [Issues](../../issues) or [Discussions](../../discussions).
