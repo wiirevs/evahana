@@ -15,9 +15,11 @@ WiiRevs doesn't include or link to any game files. You need the game's files fro
 ## Install
 
 1. You need a Wii with the [Homebrew Channel](https://wiibrew.org/wiki/Homebrew_Channel) and a FAT32 SD card. [Wii Hacks Guide](https://wii.hacks.guide) explains how.
-2. Unzip `evahana.zip` to the root of the SD card. That gives you `apps/evahana/`, and the help pictures and the music's soundfont in `wiirevs/evahana/`.
-3. From the CD's `EVA_HANA` folder, copy `EVA_HANA.EXE` and the `EH_B`, `EH_C`, `EH_F`, `EH_M`, `EH_S`, `EH_V` and `EH_W` folders into `sd:/wiirevs/evahana/`. Copy `INSTALL.BIN` from the root of the CD there too.
+2. Unzip `evahana.zip` to the root of the SD card. That gives you `apps/evahana/`, and the menu help pictures and the music's soundfont in `wiirevs/evahana/`.
+3. From the CD's `EVA_HANA` folder, copy `EVA_HANA.EXE`, `EVA_HANA.HLP` and the `EH_B`, `EH_C`, `EH_F`, `EH_M`, `EH_S`, `EH_V` and `EH_W` folders into `sd:/wiirevs/evahana/`. Copy `INSTALL.BIN` from the root of the CD there too.
 4. Start Second Hanafuda Impact from the Homebrew Channel.
+
+`EVA_HANA.HLP` is optional: the game runs without it, but Help shows the game's own pictures only when it's there.
 
 No room on the card? The game's folder can go on a USB drive instead, as `usb1:/wiirevs/evahana/` (the app stays on the SD card). When both have it, the SD card's is used.
 
